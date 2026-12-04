@@ -1,7 +1,12 @@
 # The World Today — 4 December 2026 in one picture
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/edojohn42-lab/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/edojohn42-lab/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 An entry for make.fun's **news-image-20261204** contest ("Sum up
-4 December's world news in one image").
+4 December's world news in one image") — the bounty page is
+[make.fun/bounty/news-image-20261204](https://make.fun/bounty/news-image-20261204).
 
 `main.py` copies `entry.png` to the grader's `/output/entry.png`,
 byte for byte. The image itself — a one-page newspaper front page —
